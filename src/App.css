@@ -1,0 +1,92 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background: white;
+}
+
+button.active {
+  background: #646cff;
+  color: white;
+  border-color: #646cff;
+}
+
+.player-outer-wrapper {
+  width: 100%;
+  max-width: 800px;
+  border: 1px solid #ccc;
+}
+
+.player-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Mimics the Torch/Spotlight effect */
+.torch-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 99999;
+  pointer-events: none;
+  
+  /* The "Spotlight" hole */
+  /* This is a common way to do guided tours: mask out everything but a specific area */
+  mask-image: radial-gradient(circle 200px at center, transparent, black);
+  -webkit-mask-image: radial-gradient(circle 200px at center, transparent, black);
+}
+
+.torch-button-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100000;
+}
+
+.torch-btn {
+  background: #ff0000;
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+
+.explanation {
+  max-width: 800px;
+  text-align: left;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
